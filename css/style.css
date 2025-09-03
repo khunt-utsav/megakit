@@ -1,0 +1,207 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.u-100 {
+    width: 100%;
+    background-color: #222328;
+
+}
+
+.u-1140 {
+    width: 1140px;
+    margin: auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.u-15 {
+    width: 15%;
+    padding: 10px 0px;
+}
+
+.icon {
+    list-style: none;
+    display: flex;
+}
+
+.icon li a {
+    color: gray;
+}
+
+.border-r {
+    border-right: 1px solid white;
+}
+
+.border-d {
+    border-bottom: 1px solid white;
+}
+
+.gap {
+    gap: 15px;
+}
+
+.u-85 {
+    width: 85%;
+    padding: 10px 0px;
+}
+
+.just {
+    justify-content: end;
+}
+
+.gap {
+    gap: 15px;
+}
+
+.call {
+    color: gray;
+}
+
+.call li {
+    list-style: none;
+}
+
+.call li a {
+    color: white;
+}
+
+.kit h3 {
+    color: white;
+    letter-spacing: 2px;
+}
+
+.kit h3:hover {
+    color: red;
+}
+
+.kit span {
+    color: red;
+}
+
+.align {
+    align-items: center;
+}
+
+.menu li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    justify-content: end;
+    margin: 30px;
+}
+
+.menu li a:hover {
+    color: red;
+}
+
+.button {
+    border: 2px solid red;
+    border-radius: 50px;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.button:hover {
+    background-color: #f75757;
+    color: white !important;
+}
+
+.img {
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/images/home-1.jpg);
+    ;
+    background-position: 10% 0%;
+    background-size: cover;
+    padding: 200px 0px;
+    /* height: 100vh; */
+}
+
+.par {
+    color: white;
+    font-size: large;
+    /* line-height: 425px; */
+    margin-left: 10px;
+    font-family: 'Hind';
+
+}
+
+.hed {
+    color: white;
+    /* margin-top:-180px; */
+    margin: 20px;
+    font-size: 70px;
+    font-family: 'poppins';
+    margin-bottom: 30px;
+
+}
+
+.li-hi {
+    line-height: 70px;
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url(/font/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Hind';
+    src: url(/font/Hind-Regular.ttf);
+}
+
+.btn {
+    font-size: 14px;
+    border-radius: 50px;
+    background-color: #f75757;
+    color: aliceblue;
+    text-transform: uppercase;
+    padding: 12px 40px;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: red;
+    color: white;
+}
+
+.bgcolor {
+    background-color: white;
+
+}
+
+.para {
+    color: red;
+    font-family: 'poppins';
+    margin-top: 80px;
+
+}
+
+.header {
+    color: black;
+    font-family: 'poppins';
+    margin: 10px 0px 8px;
+    font-size: xx-large;
+}
+
+.poppins {
+    font-family: 'poppins';
+}
+
+.hind {
+    font-family: 'hind';
+    display: block;
+}
+.flex-2{
+    display: flex;
+    justify-content: space-between;
+}
+.card {
+    margin-left: 0px;
+    margin-top: 20px;
+    padding-left: 20px;
+}
